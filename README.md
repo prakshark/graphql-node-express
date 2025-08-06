@@ -7,7 +7,7 @@
   import { graphqlHTTP } from "express-graphql";
   import { buildSchema } from "graphql";
   ```
-- Build a graphQL Schema structure with type(similar to mongoose schema), query(GET requests to the /graphl route), mutation(POST<PIT<DELETE requests to the /graphql route), using the buildSchema method
+- Build a graphQL Schema structure with type(similar to mongoose schema), query(GET requests to the /graphl route), mutation(POST,PUT,DELETE requests to the /graphql route), using the buildSchema method
   ```
   const schema = buildSchema(`
     type UserGQL {
